@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>C2 · 2 Bedroom Virtual Tour · Riara Oasis Residency</title>
+<title>C2 · 3 Bedroom Virtual Tour · Riara Oasis Residency</title>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -449,7 +449,7 @@ setFacts(innerWidth>900);
 // Enquiry popup: opens after 10 s on the page (or after visiting 3 rooms), once per visit
 const WA_NUM='254116333444',enq=$('#enq'),card=enq.querySelector('.card');
 const waLink=t=>`https://wa.me/${WA_NUM}?text=${encodeURIComponent(t)}`;
-$('#waFab').href=$('#waDirect').href=waLink("Hello, I saw the virtual tour of the C2 2-bedroom unit (135 m²) at Riara Oasis Residency and I'm interested.");
+$('#waFab').href=$('#waDirect').href=waLink("Hello, I saw the virtual tour of the C2 3-bedroom unit (135 m²) at Riara Oasis Residency and I'm interested.");
 let seen=false;try{seen=sessionStorage.getItem('enqSeen')==='1'}catch(_){}
 let lastFocus=null;
 function openEnq(){if(!enq.hidden)return;setFacts(false);lastFocus=document.activeElement;enq.hidden=false;document.body.classList.add('enq-open');card.focus();seen=true;try{sessionStorage.setItem('enqSeen','1')}catch(_){}}
