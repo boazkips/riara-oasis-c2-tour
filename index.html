@@ -345,7 +345,7 @@ strip.innerHTML=ROOMS.map((r,i)=>`<button class="room" role="listitem" data-id="
 
 function tex(r){
   if(cache[r.f])return Promise.resolve(cache[r.f]);
-  return new Promise((ok,no)=>loader.load(`${folder}/${r.f}.jpg?v=4`,t=>{
+  return new Promise((ok,no)=>loader.load(`${folder}/${r.f}.jpg?v=5`,t=>{
     t.encoding=THREE.sRGBEncoding;t.generateMipmaps=false;t.minFilter=THREE.LinearFilter;
     t.anisotropy=renderer.capabilities.getMaxAnisotropy();cache[r.f]=t;ok(t)},undefined,no));
 }
